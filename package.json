@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Woof Hospitality, the gatherings of Doginal Dogs.",
+  "description": "Woof Hospitality. Private tables, city weekends, and hosted rooms.",
   "scripts": {
     "start": "node server.js",
     "test": "node --test test/site.test.js"

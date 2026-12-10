@@ -29,6 +29,13 @@ test("the page names every gathering from the public record", () => {
   }
 });
 
+test("the studio is not presented as Doginal Dogs", () => {
+  assert.equal(html.includes("gatherings of Doginal Dogs"), false);
+  assert.equal(html.includes("doginaldogs.com"), false);
+  assert.equal(html.includes("holders"), false);
+  assert.ok(html.includes("weekends for Doginal Dogs"));
+});
+
 test("every photograph used on the page is in the repo", () => {
   const sources = [...html.matchAll(/src="(\/photos\/[^"]+)"/g)].map((m) => m[1]);
   assert.ok(sources.length >= 6);
