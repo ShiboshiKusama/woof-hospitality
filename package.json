@@ -1,0 +1,14 @@
+{
+  "name": "woof-hospitality",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Woof Hospitality, the gatherings of Doginal Dogs.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/site.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
